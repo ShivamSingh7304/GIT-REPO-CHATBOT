@@ -1,0 +1,16 @@
+langchain
+langchain-core 
+langchain-community 
+langchain-groq
+langchain-huggingface
+langchain-text-splitters
+
+transformers
+huggingface-hub
+python-dotenv
+numpy
+scikit-learn
+torch
+grandalf
+pypdf
+beautifulsoup4
