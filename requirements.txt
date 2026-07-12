@@ -14,3 +14,7 @@ torch
 grandalf
 pypdf
 beautifulsoup4
+chromadb 
+langchain-chroma
+sentence-transformers
+faiss-cpu
